@@ -1,10 +1,24 @@
+<div align="center">
+
+<!-- TODO: replace LinkedIn badge link with Nitin's real LinkedIn URL once he shares it, and replace avatar with his LinkedIn pic -->
+
+<img src="https://avatars.githubusercontent.com/u/261396012?v=4" width="150" height="150" style="border-radius:50%" alt="Nitin Daunde" />
+
+*My GitHub pic for now — will swap to my LinkedIn pic when I add it*
+
 # Hi, I'm Nitin 👋
 
 ### Data Analyst (Fresher) | Python | AI & Data Science
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Data+Analyst+Fresher;Python+%E2%80%A2+Pandas+%E2%80%A2+SQL;Learning+by+Building)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=nitindaunde&color=blueviolet&style=flat-square)
+
 BTech in Artificial Intelligence and Data Science — CGPA 6.7 — complete fresher, learning by building, one project at a time.
 
-> I'm looking for fresher / trainee / junior Data Analyst roles, and I'm also open to AI/ML Engineer, Python Developer, and Data Scientist (Fresher) roles.
+> 🎯 I'm looking for **fresher / trainee / junior Data Analyst** roles, and I'm also open to **AI/ML Engineer, Python Developer, and Data Scientist (Fresher)** roles.
+
+</div>
 
 ---
 
@@ -42,36 +56,84 @@ BTech in Artificial Intelligence and Data Science — CGPA 6.7 — complete fres
 
 ---
 
+## 🌱 Currently Learning
+
+- 🐼 Pandas — cleaning, grouping, and analysing real data
+- 🗄️ SQL — SELECT, JOIN, GROUP BY, and aggregates
+- 📊 Data visualisation — Matplotlib, Seaborn, and Power BI basics
+- 🤖 AI / ML basics — turning analysis into a simple prediction
+
+## 🎯 2026 Goals
+
+- [x] Start my 20-day Python + Data Analyst challenge — Day 1 done
+- [ ] Finish all 20 daily projects + 3 weekly big projects
+- [ ] Build a job-ready GitHub portfolio
+- [ ] Post every project on LinkedIn with its GitHub link
+- [ ] Land my first job as a Data Analyst (Fresher / Trainee / Junior)
+
+---
+
 ## 🛠️ Tech Stack
 
-**Data Analysis**
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Data & Visualisation
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Tools
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**What I can do with them:**
 - Excel — Pivot Tables, VLOOKUP / XLOOKUP
 - SQL — SELECT, JOIN, GROUP BY
 - Python — Pandas, NumPy, Matplotlib, Seaborn
-
-**Visualisation & AI**
-- Power BI — basics
-- AI / ML — basics
-
-**Tools**
-- Jupyter, VS Code, GitHub
+- Power BI — basics · AI / ML — basics
 
 ---
 
 ## 📊 GitHub Stats
 
+<div align="center">
+
 ![Nitin's GitHub stats](https://github-readme-stats.vercel.app/api?username=nitindaunde&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nitindaunde&layout=compact&theme=radical)
 
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=nitindaunde&theme=radical)
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=nitindaunde&theme=radical&no-frame=true&row=1&column=6)
+
 > Stats update automatically as I push my daily projects.
+
+</div>
 
 ---
 
-## 📫 How to Reach Me
+## 📫 Connect with Me
 
-- 📧 Email: [nitindaunde123@gmail.com](mailto:nitindaunde123@gmail.com)
-- 💻 GitHub: [github.com/nitindaunde](https://github.com/nitindaunde)
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-nitindaunde123@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nitindaunde123@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-nitindaunde-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitindaunde)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-link_coming_soon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+
+*LinkedIn — link coming soon*
+
+</div>
 
 ---
 

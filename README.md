@@ -44,7 +44,8 @@ BTech in Artificial Intelligence and Data Science — Marathwada Institute of Te
 |-----|---------|--------|
 | Day 1 | Sales Data Cleaning with Python + Pandas | ✅ Done |
 | Day 2 | Expense Tracker in Python | ✅ Done — total spend Rs 4,652, Food biggest (Rs 2,615) |
-| Day 3–6 | Daily small projects | ⏳ Coming up |
+| Day 3 | Student Marks Analysis in Python | ✅ Done — topper Kabir, avg 91.8, class avg 75.9 |
+| Day 4–6 | Daily small projects | ⏳ Coming up |
 | Day 7 | Superstore Sales Analysis — weekly big project | ⏳ Planned |
 | Day 14 | E-commerce SQL + Python Analysis — weekly big project | ⏳ Planned |
 | Day 20 | End-to-End Customer Churn Analysis — weekly big project | ⏳ Planned |
@@ -61,6 +62,12 @@ BTech in Artificial Intelligence and Data Science — Marathwada Institute of Te
 - Biggest category: **Food — Rs 2,615**
 - Highest-spend day: **2 Dec — Rs 1,190**
 
+**Day 3 — Student Marks Analysis:** analysed marks for 20 students across 5 subjects with Pandas — fixed 1 missing Computer mark with the median 83, removed 1 duplicate, calculated average marks per student and per subject, and made 2 charts with Matplotlib.
+
+- Topper: **Kabir — average 91.8, total 459/500**
+- Class average: **75.9** — 9 out of 20 students scored 80 or more
+- Best subject: **Computer — 79.0** · Weakest: **History — 70.7**
+
 ---
 
 ## 🌱 Currently Learning
@@ -74,6 +81,7 @@ BTech in Artificial Intelligence and Data Science — Marathwada Institute of Te
 
 - [x] Start my 20-day Python + Data Analyst challenge — Day 1 done
 - [x] Day 2 done — Expense Tracker, Rs 4,652 analysed
+- [x] Day 3 done — Student Marks Analysis, topper Kabir 91.8
 - [ ] Finish all 20 daily projects + 3 weekly big projects
 - [ ] Build a job-ready GitHub portfolio
 - [ ] Post every project on LinkedIn with its GitHub link

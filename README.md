@@ -1,10 +1,10 @@
 <div align="center">
 
-<!-- TODO: replace LinkedIn badge link with Nitin's real LinkedIn URL once he shares it, and replace avatar with his LinkedIn pic -->
+<!-- TODO: replace LinkedIn badge link with Nitin's real LinkedIn URL once he shares it -->
 
-<img src="https://avatars.githubusercontent.com/u/261396012?v=4" width="150" height="150" style="border-radius:50%" alt="Nitin Daunde" />
+<img src="profile.jpg" width="150" height="150" style="border-radius:50%" alt="Nitin Daunde" />
 
-*My GitHub pic for now — will swap to my LinkedIn pic when I add it*
+*Nitin Daunde — Data Analyst Fresher*
 
 # Hi, I'm Nitin 👋
 
@@ -14,7 +14,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nitindaunde&color=blueviolet&style=flat-square)
 
-BTech in Artificial Intelligence and Data Science — CGPA 6.7 — complete fresher, learning by building, one project at a time.
+BTech in Artificial Intelligence and Data Science — Marathwada Institute of Technology, Aurangabad — CGPA 6.7 — complete fresher, learning by building, one project at a time.
 
 > 🎯 I'm looking for **fresher / trainee / junior Data Analyst** roles, and I'm also open to **AI/ML Engineer, Python Developer, and Data Scientist (Fresher)** roles.
 
@@ -24,7 +24,7 @@ BTech in Artificial Intelligence and Data Science — CGPA 6.7 — complete fres
 
 ## 👨‍💻 About Me
 
-- 🎓 BTech in Artificial Intelligence and Data Science
+- 🎓 BTech in Artificial Intelligence and Data Science — Marathwada Institute of Technology, Aurangabad
 - 📊 Fresher with basic Data Analysis knowledge — honest about where I am, and building every day to get job-ready
 - 🐍 I love Python, data, and turning messy rows into a clear answer
 - 🌱 Learning by doing: clean data, analyse it, chart it, explain it in simple words
@@ -43,7 +43,8 @@ BTech in Artificial Intelligence and Data Science — CGPA 6.7 — complete fres
 | Day | Project | Status |
 |-----|---------|--------|
 | Day 1 | Sales Data Cleaning with Python + Pandas | ✅ Done |
-| Day 2–6 | Daily small projects | ⏳ Coming up |
+| Day 2 | Expense Tracker in Python | ✅ Done — total spend Rs 4,652, Food biggest (Rs 2,615) |
+| Day 3–6 | Daily small projects | ⏳ Coming up |
 | Day 7 | Superstore Sales Analysis — weekly big project | ⏳ Planned |
 | Day 14 | E-commerce SQL + Python Analysis — weekly big project | ⏳ Planned |
 | Day 20 | End-to-End Customer Churn Analysis — weekly big project | ⏳ Planned |

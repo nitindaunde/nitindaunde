@@ -55,6 +55,12 @@ BTech in Artificial Intelligence and Data Science — Marathwada Institute of Te
 - Best seller: **Laptop — Rs 2,80,500**
 - Top region: **West — Rs 1,15,500**
 
+**Day 2 — Expense Tracker in Python:** recorded 6 days of expenses in a CSV (21 rows), cleaned it with Pandas — fixed 1 missing Amount with the median Rs 135, removed 1 duplicate, grouped spend by category and per day with `groupby`, and made 2 charts with Matplotlib.
+
+- Total spend: **Rs 4,652 over 6 days** (Rs 775 per day on average)
+- Biggest category: **Food — Rs 2,615**
+- Highest-spend day: **2 Dec — Rs 1,190**
+
 ---
 
 ## 🌱 Currently Learning
@@ -67,6 +73,7 @@ BTech in Artificial Intelligence and Data Science — Marathwada Institute of Te
 ## 🎯 2026 Goals
 
 - [x] Start my 20-day Python + Data Analyst challenge — Day 1 done
+- [x] Day 2 done — Expense Tracker, Rs 4,652 analysed
 - [ ] Finish all 20 daily projects + 3 weekly big projects
 - [ ] Build a job-ready GitHub portfolio
 - [ ] Post every project on LinkedIn with its GitHub link

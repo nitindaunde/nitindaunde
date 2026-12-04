@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- TODO: replace LinkedIn badge link with Nitin's real LinkedIn URL once he shares it -->
+<!-- LinkedIn: https://www.linkedin.com/in/nitin-daunde/ -->
 
 <img src="profile.jpg" width="150" height="150" style="border-radius:50%" alt="Nitin Daunde" />
 
@@ -145,9 +145,9 @@ BTech in Artificial Intelligence and Data Science — Marathwada Institute of Te
 
 [![Email](https://img.shields.io/badge/Email-nitindaunde123@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nitindaunde123@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-nitindaunde-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitindaunde)
-![LinkedIn](https://img.shields.io/badge/LinkedIn-link_coming_soon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nitin--daunde-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitin-daunde/)
 
-*LinkedIn — link coming soon*
+*LinkedIn: [linkedin.com/in/nitin-daunde](https://www.linkedin.com/in/nitin-daunde/)*
 
 </div>
 
